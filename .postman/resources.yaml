@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 9081eae1-276f-46d3-80e1-dc8ea9f823db
+
+cloudResources:
+  collections:
+    ../postman/collections/Get The Book — Membership SOA API (Tugas 10 & UAS): c8d370a4-638c-409f-90a3-03e44623ee0e
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/
